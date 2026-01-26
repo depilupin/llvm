@@ -44,7 +44,7 @@ Features parity between this project and downstream projects is not guaranteed.
 Project documentation is available at:
 [DPC++ Documentation](https://intel.github.io/llvm/).
 
-### How to use DPC++
+### How to use DPC+++
 
 #### Dockerfiles
 
