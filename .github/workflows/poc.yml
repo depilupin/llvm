@@ -1,0 +1,19 @@
+name: PoC - Runner RCE (safe)
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show environment and files (safe)
+        run: |
+          echo "🔥 PoC: workflow running from PR branch"
+          echo "Runner uname:"
+          uname -a
+          echo "Current user:"
+          id
+          echo "Repo files:"
+          ls -la
